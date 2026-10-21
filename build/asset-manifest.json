@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/stylish-adding-items-react/static/css/main.33b4baf0.css",
+    "main.js": "/stylish-adding-items-react/static/js/main.77023ff0.js",
+    "index.html": "/stylish-adding-items-react/index.html",
+    "main.33b4baf0.css.map": "/stylish-adding-items-react/static/css/main.33b4baf0.css.map",
+    "main.77023ff0.js.map": "/stylish-adding-items-react/static/js/main.77023ff0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.33b4baf0.css",
+    "static/js/main.77023ff0.js"
+  ]
+}
